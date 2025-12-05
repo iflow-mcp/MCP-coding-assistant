@@ -1,15 +1,19 @@
 {
-  "name": "coding-assistant-server",
+  "name": "@iflow-mcp/coding-assistant-server",
   "version": "0.1.0",
   "description": "An MCP server providing coding assistance",
   "main": "build/index.js",
   "type": "module",
+  "bin": {
+    "coding-assistant-server": "build/src/index.js"
+  },
   "scripts": {
-    "build": "tsc -p tsconfig.json && chmod +x build/index.js",
+    "build": "tsc -p tsconfig.json && chmod +x build/src/index.js",
     "watch": "tsc --watch"
   },
   "dependencies": {
     "@langchain/openai": "*",
+    "@modelcontextprotocol/sdk": "^1.24.3",
     "@types/axios": "^0.9.36",
     "axios": "^1.7.9",
     "body-parser": "^1.20.2",
@@ -17,6 +21,7 @@
     "dotenv": "^16.4.7",
     "express": "^4.18.2",
     "express-rate-limit": "^6.7.0",
+    "glob": "^13.0.0",
     "http": "0.0.1-security",
     "langchain": "*",
     "ws": "^8.13.0"

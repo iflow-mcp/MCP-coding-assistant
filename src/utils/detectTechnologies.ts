@@ -1,6 +1,6 @@
 import fs from 'fs';
 import path from 'path';
-import glob from 'glob';
+import { glob } from 'glob';
 
 export async function detectTechnologies(projectPath: string): Promise<string[]> {
   console.log(`Detecting technologies used in the project at ${projectPath}...`);
